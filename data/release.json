@@ -1,0 +1,107 @@
+{
+  "source_repository": "https://github.com/lizhi19930671951-code/cisc7204-Class_D-Team_02-Repository",
+  "source_sha256": {
+    "audit.json": "73767b8dff905f65fa2a246c870e48bad2635c59d5912a961a78deba699cc975",
+    "trip_inventory.csv": "7f51e0450625a0b6a9d0303edba604f955c53527353b55fba731da2dc06db8c7",
+    "daily_2023.csv": "70532ad811856042233e8933adaf7b6cd2a9314766ff9ebd3e88899cab56a6b5",
+    "model_summary.json": "d23c11773f645e6408afb8b4d73c5e1242e1061b3aa2296f54adbbf050ca92c5",
+    "temperature_contrasts.csv": "21a98804d7d3645903c0c8fb276430b69aecac02f04f82f8e64ac2ecad48b7c4",
+    "coefficients.csv": "ac84846339b1b251211f1b0ae25369e5cb0bcb2d3e264c81c0d3cf26ac1f205e"
+  },
+  "audit": {
+    "shards": 40,
+    "raw_rows": 35106986,
+    "nonpositive_durations": 324,
+    "outside_2023": 276,
+    "retained_starts": 35106386,
+    "joined_dates": 365,
+    "reported_duplicate_valid_ids": 0,
+    "missing_coordinates": 18196,
+    "archive_month_mismatches": 6202
+  },
+  "monthly_starts": [
+    {
+      "month": 1,
+      "starts": 1795329
+    },
+    {
+      "month": 2,
+      "starts": 1696101
+    },
+    {
+      "month": 3,
+      "starts": 2119314
+    },
+    {
+      "month": 4,
+      "starts": 2749360
+    },
+    {
+      "month": 5,
+      "starts": 3453576
+    },
+    {
+      "month": 6,
+      "starts": 3451869
+    },
+    {
+      "month": 7,
+      "starts": 3659372
+    },
+    {
+      "month": 8,
+      "starts": 3964206
+    },
+    {
+      "month": 9,
+      "starts": 3471658
+    },
+    {
+      "month": 10,
+      "starts": 3724615
+    },
+    {
+      "month": 11,
+      "starts": 2816526
+    },
+    {
+      "month": 12,
+      "starts": 2204460
+    }
+  ],
+  "model_fit": {
+    "days": 365,
+    "calendar_r2": 0.6407644688650549,
+    "adjusted_r2": 0.7924752707291687
+  },
+  "contrasts": [
+    {
+      "key": "temp_50_to_60",
+      "label": "50 to 60 °F",
+      "estimate": 12899.89606746905,
+      "lower": 10437.327209477327,
+      "upper": 15362.464925460772
+    },
+    {
+      "key": "temp_70_to_80",
+      "label": "70 to 80 °F",
+      "estimate": 10813.665883181151,
+      "lower": 5781.652289837318,
+      "upper": 15845.679476524983
+    },
+    {
+      "key": "measurable_vs_zero",
+      "label": "Measurable vs. recorded zero",
+      "estimate": -21724.918517694034,
+      "lower": -26514.769155614056,
+      "upper": -16935.06787977401
+    },
+    {
+      "key": "trace_vs_zero",
+      "label": "Trace vs. recorded zero",
+      "estimate": -3142.009752028897,
+      "lower": -6390.688494613634,
+      "upper": 106.66899055584099
+    }
+  ]
+}
