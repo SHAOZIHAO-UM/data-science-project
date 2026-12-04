@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" role="img" aria-labelledby="title desc">
+<title id="title">Recorded Citi Bike starts by month in 2023</title><desc id="desc">January: 1,795,329; February: 1,696,101; March: 2,119,314; April: 2,749,360; May: 3,453,576; June: 3,451,869; July: 3,659,372; August: 3,964,206; September: 3,471,658; October: 3,724,615; November: 2,816,526; December: 2,204,460</desc>
+<style>text{font:15px system-ui,sans-serif;fill:#3c5060}.title{font-size:25px;font-weight:700;fill:#142b37}.unit{font-size:14px}.grid{stroke:#dbe3e6}.strong{stroke:#49616d;stroke-width:1.3}.bar{fill:#178074}.peak{fill:#0e5c54}.pos{stroke:#146c62;stroke-width:3}.neg{stroke:#a44832;stroke-width:3}.trace{stroke:#596c7d;stroke-width:3}.posdot{fill:#146c62}.negdot{fill:#a44832}.tracedot{fill:#596c7d}</style>
+<rect width="640" height="340" fill="#fff"/>
+<text x="30.00" y="36.00" text-anchor="start" class="title">Recorded starts by month</text>
+<text x="30.00" y="58.00" text-anchor="start" class="unit">Trip starts (millions)</text>
+<line x1="62.00" x2="610.00" y1="280.00" y2="280.00" class="strong"/>
+<text x="53.00" y="285.00" text-anchor="end" class="">0</text>
+<line x1="62.00" x2="610.00" y1="227.50" y2="227.50" class="grid"/>
+<text x="53.00" y="232.50" text-anchor="end" class="">1</text>
+<line x1="62.00" x2="610.00" y1="175.00" y2="175.00" class="grid"/>
+<text x="53.00" y="180.00" text-anchor="end" class="">2</text>
+<line x1="62.00" x2="610.00" y1="122.50" y2="122.50" class="grid"/>
+<text x="53.00" y="127.50" text-anchor="end" class="">3</text>
+<line x1="62.00" x2="610.00" y1="70.00" y2="70.00" class="grid"/>
+<text x="53.00" y="75.00" text-anchor="end" class="">4</text>
+<rect x="71" y="185.75" width="31" height="94.25" rx="3" class="bar"><title>Jan: 1,795,329 starts</title></rect>
+<text x="86.50" y="303.00" text-anchor="middle" class="">Jan</text>
+<rect x="116" y="190.95" width="31" height="89.05" rx="3" class="bar"><title>Feb: 1,696,101 starts</title></rect>
+<text x="131.50" y="303.00" text-anchor="middle" class="">Feb</text>
+<rect x="161" y="168.74" width="31" height="111.26" rx="3" class="bar"><title>Mar: 2,119,314 starts</title></rect>
+<text x="176.50" y="303.00" text-anchor="middle" class="">Mar</text>
+<rect x="206" y="135.66" width="31" height="144.34" rx="3" class="bar"><title>Apr: 2,749,360 starts</title></rect>
+<text x="221.50" y="303.00" text-anchor="middle" class="">Apr</text>
+<rect x="251" y="98.69" width="31" height="181.31" rx="3" class="bar"><title>May: 3,453,576 starts</title></rect>
+<text x="266.50" y="303.00" text-anchor="middle" class="">May</text>
+<rect x="296" y="98.78" width="31" height="181.22" rx="3" class="bar"><title>Jun: 3,451,869 starts</title></rect>
+<text x="311.50" y="303.00" text-anchor="middle" class="">Jun</text>
+<rect x="341" y="87.88" width="31" height="192.12" rx="3" class="bar"><title>Jul: 3,659,372 starts</title></rect>
+<text x="356.50" y="303.00" text-anchor="middle" class="">Jul</text>
+<rect x="386" y="71.88" width="31" height="208.12" rx="3" class="peak"><title>Aug: 3,964,206 starts</title></rect>
+<text x="401.50" y="303.00" text-anchor="middle" class="">Aug</text>
+<rect x="431" y="97.74" width="31" height="182.26" rx="3" class="bar"><title>Sep: 3,471,658 starts</title></rect>
+<text x="446.50" y="303.00" text-anchor="middle" class="">Sep</text>
+<rect x="476" y="84.46" width="31" height="195.54" rx="3" class="bar"><title>Oct: 3,724,615 starts</title></rect>
+<text x="491.50" y="303.00" text-anchor="middle" class="">Oct</text>
+<rect x="521" y="132.13" width="31" height="147.87" rx="3" class="bar"><title>Nov: 2,816,526 starts</title></rect>
+<text x="536.50" y="303.00" text-anchor="middle" class="">Nov</text>
+<rect x="566" y="164.27" width="31" height="115.73" rx="3" class="bar"><title>Dec: 2,204,460 starts</title></rect>
+<text x="581.50" y="303.00" text-anchor="middle" class="">Dec</text>
+<text x="337.00" y="328.00" text-anchor="middle" class="unit">Calendar month, 2023</text>
+</svg>
